@@ -1,0 +1,8 @@
+data/
+target/
+build/
+.gradle/
+.idea/
+*.iml
+.vscode/
+test-results/

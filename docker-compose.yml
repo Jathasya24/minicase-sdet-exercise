@@ -1,0 +1,9 @@
+services:
+  minicase:
+    build:
+      context: .
+      dockerfile: app/Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/srv/minicase/data
