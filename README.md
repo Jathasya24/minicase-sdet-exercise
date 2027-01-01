@@ -92,6 +92,13 @@ All four risks have an automated assertion. The product meets the requirement fo
 
 **Most consequential gap:** D8. A reviewer moves `receipt_date` later and an untouched onset date becomes more than 10 years older, yet the suite still passes. Proposed check: seed onset 2016-03-15 with receipt 2026-03-14, patch the receipt date to 2026-03-20, and assert 422 with stored values unchanged.
 
+## Assumptions and unfinished work
+
+- Responses are validated against `openapi.yaml`; request validation is off because rejection tests send invalid bodies on purpose.
+- The term-length rule is the boundary test, because the age boundary is itself defective (D3).
+- Unfinished: D2 to D10 are not fixed, D7 to D10 are not reproduced, and code coverage was not measured.
+- Next check: the D8 assertion described under the risk map.
+- Active time: about 6-7 hours.
 
 ## Use of AI tools
 
