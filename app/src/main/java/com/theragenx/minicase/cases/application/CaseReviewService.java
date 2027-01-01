@@ -184,15 +184,8 @@ public class CaseReviewService {
         }
 
         List<EventInput> updates = events.stream().filter(event -> event.recordId() != null).toList();
-        if (!deleted.isEmpty()) {
-            // Keep the stored rows in step with the list the client sent.
-            for (int i = 0; i < Math.min(existing.size(), updates.size()); i++) {
-                updateEvent(existing.get(i).recordId(), updates.get(i));
-            }
-            deleted.forEach(cases::deleteEvent);
-        } else {
-            updates.forEach(event -> updateEvent(event.recordId(), event));
-        }
+        updates.forEach(event -> updateEvent(event.recordId(), event));
+        deleted.forEach(cases::deleteEvent);
 
         for (EventInput event : events) {
             if (event.recordId() == null) {
