@@ -1,0 +1,76 @@
+{
+  "onset_date" : {
+    "score" : 0.8947368421052632,
+    "counts" : {
+      "CORRECT" : 17,
+      "WRONG" : 2
+    }
+  },
+  "patient_age" : {
+    "score" : 0.8888888888888888,
+    "counts" : {
+      "CORRECT" : 8,
+      "WRONG" : 1,
+      "ABSENT" : 1
+    }
+  },
+  "pooled" : {
+    "score" : 0.9534883720930233,
+    "counts" : {
+      "CORRECT" : 82,
+      "WRONG" : 3,
+      "MISSING" : 1,
+      "ABSENT" : 1
+    }
+  },
+  "receipt_date" : {
+    "score" : 1.0,
+    "counts" : {
+      "CORRECT" : 10
+    }
+  },
+  "reporter_type" : {
+    "score" : 1.0,
+    "counts" : {
+      "CORRECT" : 10
+    }
+  },
+  "serious" : {
+    "score" : 0.9473684210526315,
+    "counts" : {
+      "CORRECT" : 18,
+      "MISSING" : 1
+    }
+  },
+  "term" : {
+    "score" : 1.0,
+    "counts" : {
+      "CORRECT" : 19
+    }
+  },
+  "high_confidence_wrong_or_extra" : [ {
+    "doc" : "doc-05",
+    "field" : "onset_date",
+    "term" : "hepatic enzyme increased",
+    "expected" : "\"2026-02-03\"",
+    "actual" : "\"2026-03-02\"",
+    "confidence" : "High",
+    "outcome" : "WRONG"
+  }, {
+    "doc" : "doc-08",
+    "field" : "onset_date",
+    "term" : "muscle pain",
+    "expected" : "\"2026-06-05\"",
+    "actual" : "\"2026-05-06\"",
+    "confidence" : "High",
+    "outcome" : "WRONG"
+  }, {
+    "doc" : "doc-09",
+    "field" : "patient_age",
+    "term" : "",
+    "expected" : "0",
+    "actual" : "8",
+    "confidence" : "High",
+    "outcome" : "WRONG"
+  } ]
+}
